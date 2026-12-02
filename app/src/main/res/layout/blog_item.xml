@@ -136,6 +136,7 @@
             android:padding="10dp"
             android:src="@android:drawable/ic_menu_delete"
             app:layout_constraintBottom_toBottomOf="@id/editButton"
+            app:layout_constraintEnd_toStartOf="@+id/likeButton"
             app:layout_constraintStart_toEndOf="@id/editButton"
             app:layout_constraintTop_toTopOf="@id/editButton"
             app:tint="@color/red"
